@@ -1,0 +1,12 @@
+numpy
+scipy
+librosa
+soundfile
+noisereduce
+tensorflow==2.12.0
+scikit-learn
+matplotlib
+pandas
+ffmpeg-python
+tqdm
+
